@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tutoriais Oficiais — MDA EletroCAD | Francelino Neto Santos</title>
+  <meta name="description" content="Vídeo-aulas passo a passo do software MDA EletroCAD: planta baixa 2D, sobrado, vista 3D pré-laje, auditoria NBR 5410, orçamento e entrega em PDF A3." />
+  <meta property="og:title" content="Tutoriais Oficiais — MDA EletroCAD | Francelino Neto Santos" />
+  <meta property="og:description" content="Aprenda a projetar instalações elétricas NBR 5410, 3D, quadros e pranchas A3 com as vídeo-aulas oficiais do MDA EletroCAD." />
+  <meta property="og:image" content="https://netosantos999.github.io/-portef-lio/preview.png" />
+  <meta property="og:url" content="https://netosantos999.github.io/-portef-lio/tutoriais.html" />
+  <meta property="og:type" content="website" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'sans-serif'] },
+          colors: {
+            primary: '#f97316',
+            dark: '#0f172a',
+            card: '#1e293b',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans antialiased bg-dark text-slate-100 selection:bg-primary selection:text-white">
+  <header class="sticky top-0 z-50 glass bg-slate-950/85 backdrop-blur border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <a href="index2.0.html" class="flex items-center gap-3">
+        <img src="fotoperfil.png" alt="Francelino Neto Santos" class="w-10 h-10 rounded-full border-2 border-primary object-cover">
+        <div>
+          <span class="font-bold text-lg text-white block leading-none">MDA <span class="text-primary">EletroCAD</span></span>
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Central de Vídeo-Aulas • Neto Santos</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="index2.0.html" class="hover:text-primary transition-colors">Portfólio Completo</a>
+        <a href="index2.0.html#servicos" class="hover:text-primary transition-colors">Projetos &amp; Consultoria</a>
+        <a href="index2.0.html#contato" class="px-5 py-2 rounded-full bg-primary hover:bg-orange-600 text-white font-semibold transition-colors">Falar com o Autor</a>
+      </nav>
+      <a href="index2.0.html" class="md:hidden px-4 py-2 rounded-full bg-slate-800 text-white text-xs font-semibold">← Portfólio</a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-12 md:py-16 space-y-16">
+    <!-- Hero -->
+    <section class="text-center max-w-4xl mx-auto space-y-5">
+      <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-primary/15 text-orange-300 border border-primary/40">
+        Treinamento Gratuito • Do Zero à Plotagem A3 Executiva
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight">
+        Vídeo-Aulas Oficiais do <span class="text-primary">MDA EletroCAD</span>
+      </h1>
+      <p class="text-slate-300 text-base md:text-lg leading-relaxed">
+        Assista ao passo a passo prático criado por <strong>Francelino Neto Santos (CFT 02475882379)</strong> para dominar o fluxo completo do software — da planta baixa 2D e vista 3D pré-laje até a auditoria NBR 5410, orçamento e entrega de pranchas A3.
+      </p>
+      <div class="flex flex-wrap justify-center gap-3 pt-2">
+        <a href="midia_eletrocad/tutorial_casa_6x25_site.html" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm transition-colors">
+          🎓 Abrir Guia Interativo (Casa 6×25m)
+        </a>
+        <a href="midia_eletrocad/Sobrado_Pranchas_Executivas_A3_Final.pdf" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-primary text-white font-semibold text-sm border border-slate-700 transition-colors">
+          📄 Baixar Pranchas A3 Exemplo (PDF)
+        </a>
+        <button id="copy-tutorials-link" type="button" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-emerald-600 text-white font-semibold text-sm border border-slate-700 transition-colors">
+          🔗 Copiar Link para Indicar
+        </button>
+      </div>
+      <p id="copy-tutorials-feedback" class="text-xs text-emerald-400 hidden"></p>
+    </section>
+
+    <!-- Grid de Vídeo-Aulas -->
+    <section class="grid md:grid-cols-2 gap-8">
+      <!-- Aula 1 -->
+      <article class="glass bg-slate-900/75 rounded-3xl border border-slate-700 overflow-hidden shadow-xl flex flex-col">
+        <video controls preload="metadata" poster="midia_eletrocad/slide-1-planta-2d.jpg" class="w-full aspect-video bg-black">
+          <source src="midia_eletrocad/tutorial_casa_6x25_youtube.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo HTML5.
+        </video>
+        <div class="p-6 space-y-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Aula 01 • Fluxo Completo</span>
+          <h2 class="text-xl font-bold text-white">Casa 6×25m Completa — Da Escala à NBR 5410</h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Lançamento de cômodos, pontos de tomada/iluminação, divisão de circuitos, dimensionamento e conferência normativa em minutos.
+          </p>
+        </div>
+      </article>
+
+      <!-- Aula 2 -->
+      <article class="glass bg-slate-900/75 rounded-3xl border border-slate-700 overflow-hidden shadow-xl flex flex-col">
+        <video controls preload="metadata" poster="midia_eletrocad/slide-2-vista-3d-postes.jpg" class="w-full aspect-video bg-black">
+          <source src="midia_eletrocad/tutorial_02_planta_sobrado_vista3d.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo HTML5.
+        </video>
+        <div class="p-6 space-y-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Aula 02 • Sobrado &amp; BIM 3D</span>
+          <h2 class="text-xl font-bold text-white">Planta de Sobrado, Pavimentos &amp; Vista 3D</h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Como trabalhar com múltiplos pavimentos, prumadas entre quadros e inspeção espacial 3D em modo obra pré-laje.
+          </p>
+        </div>
+      </article>
+
+      <!-- Aula 3 -->
+      <article class="glass bg-slate-900/75 rounded-3xl border border-slate-700 overflow-hidden shadow-xl flex flex-col">
+        <video controls preload="metadata" poster="midia_eletrocad/slide-1-planta-2d.jpg" class="w-full aspect-video bg-black">
+          <source src="midia_eletrocad/tutorial_03_resolvendo_erros_obra_circuitos.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo HTML5.
+        </video>
+        <div class="p-6 space-y-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Aula 03 • Auditoria Inteligente</span>
+          <h2 class="text-xl font-bold text-white">Resolvendo Erros de Obra &amp; Circuitos</h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Identificando trechos sem caminho, taxas de ocupação de eletrodutos, DR obrigatório em áreas molhadas e ajustes automáticos.
+          </p>
+        </div>
+      </article>
+
+      <!-- Aula 4 -->
+      <article class="glass bg-slate-900/75 rounded-3xl border border-slate-700 overflow-hidden shadow-xl flex flex-col">
+        <video controls preload="metadata" poster="midia_eletrocad/slide-3-quadros-pranchas.jpg" class="w-full aspect-video bg-black">
+          <source src="midia_eletrocad/tutorial_04_orcamento_proposta_entrega_pdfs.mp4" type="video/mp4">
+          Seu navegador não suporta vídeo HTML5.
+        </video>
+        <div class="p-6 space-y-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Aula 04 • Entrega Profissional</span>
+          <h2 class="text-xl font-bold text-white">Orçamento, Proposta &amp; Entrega de PDFs A3</h2>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Geração da lista completa de materiais, memorial descritivo e caderno executivo A3 pronto para entrega ao cliente e à obra.
+          </p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Bloco de Autor & Serviços (Captação + Compartilhamento) -->
+    <section class="glass bg-gradient-to-br from-slate-900 via-slate-900 to-orange-950/25 rounded-3xl border border-primary/35 p-8 md:p-10 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-8 space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-primary">Desenvolvido por Quem Vive a Obra</span>
+        <h2 class="text-2xl md:text-3xl font-extrabold text-white">Precisa de Projeto Elétrico, Subestação ou Suporte Técnico?</h2>
+        <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+          Sou <strong>Francelino Neto Santos (CFT 02475882379 • GWO BST)</strong>, eletrotécnico com atuação em <strong>Subestações de 69 kV e 230 kV</strong> e projetos conforme ABNT NBR 5410. Atendo pessoas físicas, construtoras e empresas em projetos executivos, iluminação de praças, consultoria e implantação do <strong>MDA EletroCAD</strong>.
+        </p>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-3">
+        <a href="https://wa.me/5588988136586?text=Ol%C3%A1%20Neto%2C%20assisti%20aos%20tutoriais%20do%20MDA%20EletroCAD%20e%20gostaria%20de%20falar%20sobre%20um%20projeto%20ou%20consultoria." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm text-center transition-colors">
+          Falar no WhatsApp: (88) 98813-6586
+        </a>
+        <a href="https://wa.me/?text=Recomendo%20o%20MDA%20EletroCAD%20e%20os%20projetos%20de%20Francelino%20Neto%20Santos%20(NBR%205410%2C%203D%2C%20Pranchas%20A3%20e%20Comandos)%3A%20https%3A%2F%2Fnetosantos999.github.io%2F-portef-lio%2Findex2.0.html" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-primary text-white font-semibold text-xs text-center border border-slate-700 transition-colors">
+          Indicar MDA EletroCAD no WhatsApp
+        </a>
+        <a href="index2.0.html" class="w-full py-3 px-5 rounded-xl bg-slate-950/80 hover:bg-slate-800 text-slate-200 font-semibold text-xs text-center border border-slate-800 transition-colors">
+          Ver Portfólio, Obras 230 kV &amp; Serviços
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-xs space-y-2">
+    <p>© <span id="year">2026</span> Francelino Neto Santos • MDA Projetos Elétricos • CFT Ativo 02475882379</p>
+    <p><a href="privacidade.html" class="hover:text-primary underline underline-offset-4">Política de Privacidade — MDA EletroCAD</a></p>
+  </footer>
+
+  <script>
+    (() => {
+      const y = document.getElementById('year');
+      if (y) y.textContent = String(new Date().getFullYear());
+
+      const copyBtn = document.getElementById('copy-tutorials-link');
+      const feedback = document.getElementById('copy-tutorials-feedback');
+      const shareUrl = 'https://netosantos999.github.io/-portef-lio/index2.0.html';
+      if (copyBtn) {
+        copyBtn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(shareUrl);
+            if (feedback) {
+              feedback.textContent = 'Link oficial copiado! Cole no WhatsApp ou envie para sua equipe.';
+              feedback.classList.remove('hidden');
+            }
+          } catch (_) {
+            if (feedback) {
+              feedback.textContent = `Copie e compartilhe: ${shareUrl}`;
+              feedback.classList.remove('hidden');
+            }
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

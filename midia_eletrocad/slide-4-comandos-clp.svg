@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#132238"/>
+    </linearGradient>
+    <linearGradient id="orangeGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- Top Bar -->
+  <rect x="44" y="36" width="1192" height="68" rx="14" fill="#0b1322" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="80" cy="70" r="16" fill="url(#orangeGlow)"/>
+  <path d="M82 59 L73 72 H80 L78 82 L88 68 H81 Z" fill="#ffffff"/>
+  <text x="110" y="66" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="19" font-weight="800">MDA ELETROCAD — MÓDULO COMANDOS ELÉTRICOS, CLP LADDER &amp; BIBLIOTECA BIM 2D</text>
+  <text x="110" y="87" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">ABNT NBR 5410 • NBR 5444 • IEC 60947-4-1 • NR-12 • PLOTAGEM A3 VETORIAL</text>
+  <rect x="1038" y="52" width="176" height="34" rx="17" fill="#f97316" fill-opacity="0.18" stroke="#f97316" stroke-width="1.2"/>
+  <text x="1126" y="74" text-anchor="middle" fill="#fb923c" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700">SIMULADOR + A3</text>
+
+  <!-- Left Card: Multifilar Força & NR-12 -->
+  <rect x="44" y="128" width="582" height="548" rx="16" fill="#0b1424" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="72" y="164" fill="#38bdf8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">1. DIAGRAMA MULTIFILAR &amp; AUDITORIA NR-12 / IEC 60947</text>
+
+  <!-- L1 L2 L3 bus -->
+  <line x1="88" y1="205" x2="310" y2="205" stroke="#94a3b8" stroke-width="3.2"/>
+  <line x1="88" y1="226" x2="310" y2="226" stroke="#ef4444" stroke-width="3.2"/>
+  <line x1="88" y1="247" x2="310" y2="247" stroke="#f8fafc" stroke-width="3.2"/>
+  <text x="70" y="209" fill="#cbd5e1" font-family="monospace" font-size="13" font-weight="700">L1</text>
+  <text x="70" y="230" fill="#ef4444" font-family="monospace" font-size="13" font-weight="700">L2</text>
+  <text x="70" y="251" fill="#f8fafc" font-family="monospace" font-size="13" font-weight="700">L3</text>
+
+  <!-- Vertical motor feeders -->
+  <line x1="150" y1="205" x2="150" y2="540" stroke="#94a3b8" stroke-width="2.5"/>
+  <line x1="200" y1="226" x2="200" y2="540" stroke="#ef4444" stroke-width="2.5"/>
+  <line x1="250" y1="247" x2="250" y2="540" stroke="#f8fafc" stroke-width="2.5"/>
+
+  <!-- Disjuntor Motor Q1 -->
+  <rect x="122" y="282" width="156" height="58" rx="8" fill="#132238" stroke="#38bdf8" stroke-width="1.8"/>
+  <text x="200" y="308" text-anchor="middle" fill="#e2e8f0" font-family="Inter, sans-serif" font-size="14" font-weight="700">Q1 • 3P 16A (Curva D)</text>
+  <text x="200" y="327" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">Disjuntor Motor MPW</text>
+
+  <!-- Contator K1 -->
+  <rect x="122" y="370" width="156" height="52" rx="8" fill="#132238" stroke="#f97316" stroke-width="1.8"/>
+  <text x="200" y="394" text-anchor="middle" fill="#fed7aa" font-family="Inter, sans-serif" font-size="14" font-weight="700">K1 • AC-3 (9A)</text>
+  <text x="200" y="412" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11.5">Bobina 24 VCC SELV</text>
+
+  <!-- Relé Térmico -->
+  <rect x="122" y="448" width="156" height="48" rx="8" fill="#1a1812" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="200" y="471" text-anchor="middle" fill="#fde68a" font-family="Inter, sans-serif" font-size="13.5" font-weight="700">FT1 (Ajuste 5.28 A)</text>
+  <text x="200" y="487" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="11">Proteção Térmica</text>
+
+  <!-- Motor M1 -->
+  <circle cx="200" cy="576" r="46" fill="#0f172a" stroke="#38bdf8" stroke-width="2.6"/>
+  <text x="200" y="574" text-anchor="middle" fill="#f8fafc" font-family="Inter, sans-serif" font-size="22" font-weight="900">M</text>
+  <text x="200" y="595" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700">3~ • 3 CV</text>
+
+  <!-- Ladder Panel on inside-right of left card -->
+  <rect x="332" y="196" width="268" height="390" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.4"/>
+  <text x="352" y="226" fill="#fb923c" font-family="Inter, sans-serif" font-size="13" font-weight="800">LÓGICA CLP LADDER (AO VIVO)</text>
+  <!-- Rung 1 -->
+  <line x1="352" y1="264" x2="352" y2="395" stroke="#22c55e" stroke-width="2.5"/>
+  <line x1="578" y1="264" x2="578" y2="395" stroke="#38bdf8" stroke-width="2.5"/>
+  <line x1="352" y1="286" x2="578" y2="286" stroke="#22c55e" stroke-width="2"/>
+  <rect x="376" y="272" width="38" height="28" rx="4" fill="#14532d" stroke="#22c55e"/>
+  <text x="395" y="290" text-anchor="middle" fill="#bbf7d0" font-family="monospace" font-size="11.5" font-weight="700">I0.0</text>
+  <rect x="434" y="272" width="38" height="28" rx="4" fill="#1e293b" stroke="#94a3b8"/>
+  <text x="453" y="290" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="11.5" font-weight="700">/EM</text>
+  <rect x="514" y="272" width="44" height="28" rx="14" fill="#1d4ed8" stroke="#60a5fa"/>
+  <text x="536" y="290" text-anchor="middle" fill="#eff6ff" font-family="monospace" font-size="11.5" font-weight="700">Q0.0</text>
+  <!-- Rung 2 -->
+  <line x1="352" y1="352" x2="578" y2="352" stroke="#f97316" stroke-width="2"/>
+  <rect x="376" y="338" width="54" height="28" rx="4" fill="#431407" stroke="#f97316"/>
+  <text x="403" y="356" text-anchor="middle" fill="#fed7aa" font-family="monospace" font-size="11" font-weight="700">TON 5s</text>
+  <rect x="514" y="338" width="44" height="28" rx="14" fill="#15803d" stroke="#4ade80"/>
+  <text x="536" y="356" text-anchor="middle" fill="#dcfce7" font-family="monospace" font-size="11.5" font-weight="700">Q0.1</text>
+
+  <!-- Normative badges -->
+  <rect x="352" y="424" width="228" height="40" rx="8" fill="#14532d" fill-opacity="0.45" stroke="#22c55e" stroke-opacity="0.6"/>
+  <text x="366" y="449" fill="#86efac" font-family="Inter, sans-serif" font-size="12" font-weight="700">✓ NR-12 • Comando 24 VCC SELV</text>
+  <rect x="352" y="476" width="228" height="40" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <text x="366" y="501" fill="#bae6fd" font-family="Inter, sans-serif" font-size="12" font-weight="700">✓ Queda Partida: 0.71% (&lt;= 10%)</text>
+  <rect x="352" y="528" width="228" height="40" rx="8" fill="#1e293b" stroke="#f97316" stroke-opacity="0.5"/>
+  <text x="366" y="553" fill="#fed7aa" font-family="Inter, sans-serif" font-size="12" font-weight="700">✓ Painel Físico DIN + BOM</text>
+
+  <!-- Right Card: Detalhes Típicos BIM 2D ABNT -->
+  <rect x="654" y="128" width="582" height="548" rx="16" fill="#0b1424" stroke="#1e3a5f" stroke-width="1.5"/>
+  <text x="682" y="164" fill="#fb923c" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">2. PRANCHAS A3 VETORIAIS &amp; DETALHES TÍPICOS BIM 2D</text>
+
+  <!-- Technical preview frame (light vector CAD sheet preview) -->
+  <rect x="682" y="196" width="526" height="390" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Sheet border -->
+  <rect x="698" y="212" width="494" height="358" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Header box in preview -->
+  <rect x="698" y="212" width="494" height="34" fill="#e2e8f0" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="712" y="234" fill="#0f172a" font-family="Inter, sans-serif" font-size="12.5" font-weight="800">DET-01 / DET-02 — LAJE TRELIÇADA H8, BEP &amp; QDC DIN (ABNT NBR 5410)</text>
+
+  <!-- Mini slab & conduit cross section -->
+  <rect x="730" y="274" width="220" height="24" fill="#cbd5e1" stroke="#475569"/>
+  <rect x="730" y="298" width="54" height="34" fill="#e2e8f0" stroke="#64748b"/>
+  <rect x="794" y="298" width="60" height="34" fill="#f1f5f9" stroke="#64748b"/>
+  <rect x="864" y="298" width="60" height="34" fill="#e2e8f0" stroke="#64748b"/>
+  <path d="M 736 286 H 824 Q 842 286 842 308 V 438" fill="none" stroke="#f59e0b" stroke-width="6.5" stroke-linecap="round"/>
+  <rect x="827" y="424" width="30" height="44" rx="3" fill="#3b82f6" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="742" y="406" fill="#0f172a" font-family="Inter, sans-serif" font-size="11" font-weight="700">Eletroduto Ø25mm</text>
+  <text x="742" y="421" fill="#475569" font-family="Inter, sans-serif" font-size="10">na capa + caixa 4×2"</text>
+
+  <!-- Mini QDC & BEP -->
+  <rect x="976" y="274" width="188" height="218" rx="6" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="994" y="294" width="152" height="20" rx="3" fill="#2563eb"/>
+  <text x="1070" y="308" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">BARRA NEUTRO PÓS-IDR</text>
+  <rect x="994" y="324" width="152" height="20" rx="3" fill="#16a34a"/>
+  <text x="1070" y="338" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">BARRA PE / BEP</text>
+  <!-- Breakers -->
+  <rect x="994" y="366" width="34" height="58" rx="3" fill="#e2e8f0" stroke="#1e293b"/>
+  <rect x="1033" y="366" width="34" height="58" rx="3" fill="#e2e8f0" stroke="#1e293b"/>
+  <rect x="1072" y="366" width="34" height="58" rx="3" fill="#dbeafe" stroke="#1d4ed8"/>
+  <rect x="1111" y="366" width="35" height="58" rx="3" fill="#fee2e2" stroke="#dc2626"/>
+  <text x="1070" y="452" text-anchor="middle" fill="#0f172a" font-family="Inter, sans-serif" font-size="11" font-weight="700">DPS Classe II + IDR 30mA</text>
+  <text x="1070" y="468" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="10">Cores NBR 5410 + Selo NBR 5444</text>
+
+  <!-- Titleblock strip -->
+  <rect x="698" y="516" width="494" height="54" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="714" y="539" fill="#0f172a" font-family="Inter, sans-serif" font-size="11.5" font-weight="800">CADERNO COMPLETO A3 + MEMORIAL DE CÁLCULO + BOM</text>
+  <text x="714" y="557" fill="#475569" font-family="Inter, sans-serif" font-size="10.5">Responsável: Francelino Neto Santos • CFT 02475882379 • MDA EletroCAD</text>
+
+  <text x="682" y="628" fill="#cbd5e1" font-family="Inter, sans-serif" font-size="13.5" font-weight="600">✓ Importação de blocos .SVG / .DXF na Biblioteca • ✓ Corte Vertical + Poste/Praça + Lista de Materiais</text>
+</svg>
