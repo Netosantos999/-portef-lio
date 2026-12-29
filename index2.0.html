@@ -3,16 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  
-  <meta property="og:title" content="Francelino Neto Santos — Gestão de Obras e Infraestrutura" />
-  <meta property="og:description" content="Especialista em Subestações e Liderança de Equipes com foco em eficiência técnica." />
-  <meta property="og:image" content="https://netosantos999.github.io/-portef-lio/preview.png" />
-  <meta property="og:type" content="website" />
 
-  <title>Francelino Neto Santos — Engenharia e Gestão</title>
-  
+  <meta property="og:title" content="Francelino Neto Santos — Engenharia Elétrica, Subestações & MDA EletroCAD" />
+  <meta property="og:description" content="Eletrotécnico CFT Ativo, GWO BST e Especialista em Subestações (69 kV / 230 kV). Criador do software MDA EletroCAD para projetos elétricos ABNT NBR 5410, 3D, Pranchas A3 e Comandos/CLP." />
+  <meta property="og:image" content="https://netosantos999.github.io/-portef-lio/preview.png" />
+  <meta property="og:url" content="https://netosantos999.github.io/-portef-lio/" />
+  <meta property="og:type" content="website" />
+  <meta name="description" content="Portfólio profissional de Francelino Neto Santos: projetos elétricos NBR 5410, subestações de alta tensão (69 kV e 230 kV), consultoria para empresas e software MDA EletroCAD." />
+
+  <title>Francelino Neto Santos — Engenharia Elétrica, Subestações & MDA EletroCAD</title>
+
   <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="stylesheet" href="css/style.css">
@@ -23,7 +25,7 @@
         extend: {
           fontFamily: { sans: ['Inter', 'sans-serif'] },
           colors: {
-            primary: '#f97316', 
+            primary: '#f97316',
             dark: '#0f172a',
             card: '#1e293b',
           }
@@ -35,74 +37,90 @@
 <body class="font-sans antialiased selection:bg-primary selection:text-white bg-dark text-slate-100">
 
   <!-- Header -->
-  <header class="fixed w-full top-0 z-50 glass transition-all duration-300">
+  <header class="fixed w-full top-0 z-50 glass bg-slate-950/80 backdrop-blur border-b border-slate-800/80 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
-        <div class="flex items-center gap-3">
-          <img src="fotoperfil.png" alt="Foto de Perfil" class="w-12 h-12 rounded-full border-2 border-primary object-cover shadow-md">
-          <span class="font-bold text-xl tracking-tight text-white">Neto<span class="text-primary">Santos</span></span>
-        </div>
-        
+        <a href="#" class="flex items-center gap-3 group">
+          <img src="fotoperfil.png" alt="Francelino Neto Santos" class="w-11 h-11 rounded-full border-2 border-primary object-cover shadow-md">
+          <div>
+            <span class="font-bold text-lg sm:text-xl tracking-tight text-white block leading-none">Neto<span class="text-primary">Santos</span></span>
+            <span class="text-[11px] font-semibold tracking-wider uppercase text-slate-400">Engenharia • MDA EletroCAD</span>
+          </div>
+        </a>
+
         <!-- Desktop Menu -->
-        <nav class="hidden md:flex space-x-8 text-sm font-medium text-slate-300">
+        <nav class="hidden lg:flex items-center space-x-7 text-sm font-medium text-slate-300">
           <a href="#sobre" class="hover:text-primary transition-colors">Sobre</a>
           <a href="#experiencia" class="hover:text-primary transition-colors">Trajetória</a>
           <a href="#galeria" class="hover:text-primary transition-colors">Obras</a>
-          <a href="#inovacao" class="hover:text-primary transition-colors">Tecnologia</a>
+          <a href="#inovacao" class="text-primary font-semibold hover:text-orange-400 transition-colors">MDA EletroCAD</a>
+          <a href="#servicos" class="hover:text-primary transition-colors">Serviços</a>
           <a href="#calculadoras" class="hover:text-primary transition-colors">Ferramentas</a>
-          <a href="#contato" class="px-5 py-2.5 rounded-full bg-primary text-white hover:bg-orange-600 transition-all shadow-lg shadow-orange-500/20">Contato</a>
+          <a href="#contato" class="px-5 py-2.5 rounded-full bg-primary text-white font-semibold hover:bg-orange-600 transition-all shadow-lg shadow-orange-500/20">Orçamento / Contato</a>
         </nav>
 
         <!-- Mobile Menu Button -->
-        <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none p-2">
+        <button id="menu-btn" aria-label="Abrir menu" class="lg:hidden text-slate-300 hover:text-white focus:outline-none p-2">
           <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" /></svg>
         </button>
       </div>
     </div>
 
     <!-- Mobile Menu Overlay -->
-    <div id="menu" class="hidden md:hidden absolute top-20 left-0 w-full glass border-t border-slate-700 shadow-2xl transition-all duration-300">
+    <div id="menu" class="hidden lg:hidden absolute top-20 left-0 w-full glass bg-slate-950/95 backdrop-blur border-t border-slate-700 shadow-2xl transition-all duration-300">
       <div class="px-4 py-6 space-y-2 text-center">
         <a href="#sobre" class="block px-3 py-3 text-slate-300 hover:bg-white/5 rounded-lg transition-colors">Sobre</a>
         <a href="#experiencia" class="block px-3 py-3 text-slate-300 hover:bg-white/5 rounded-lg transition-colors">Trajetória</a>
         <a href="#galeria" class="block px-3 py-3 text-slate-300 hover:bg-white/5 rounded-lg transition-colors">Obras</a>
-        <a href="#inovacao" class="block px-3 py-3 text-slate-300 hover:bg-white/5 rounded-lg transition-colors">Tecnologia</a>
+        <a href="#inovacao" class="block px-3 py-3 text-primary font-semibold hover:bg-white/5 rounded-lg transition-colors">MDA EletroCAD</a>
+        <a href="#servicos" class="block px-3 py-3 text-slate-300 hover:bg-white/5 rounded-lg transition-colors">Serviços (Pessoas e Empresas)</a>
         <a href="#calculadoras" class="block px-3 py-3 text-slate-300 hover:bg-white/5 rounded-lg transition-colors">Ferramentas</a>
-        <a href="#contato" class="block px-3 py-3 text-primary font-bold bg-primary/10 rounded-lg mt-4">Contato</a>
+        <a href="#contato" class="block px-3 py-3 text-white font-bold bg-primary rounded-lg mt-4">Solicitar Contato</a>
       </div>
     </div>
   </header>
 
   <!-- Hero Section -->
   <section class="pt-32 pb-20 px-4 hero-bg min-h-screen flex items-center justify-center text-center relative overflow-hidden">
-    <!-- Background Elements -->
     <div class="absolute top-1/4 left-10 w-72 h-72 bg-primary/20 rounded-full blur-[100px] -z-10"></div>
-    <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-blue-600/10 rounded-full blur-[100px] -z-10"></div>
+    <div class="absolute bottom-1/4 right-10 w-96 h-96 bg-blue-600/15 rounded-full blur-[100px] -z-10"></div>
 
-    <div class="max-w-5xl mx-auto relative z-10" data-aos="fade-up" data-aos-duration="1000">
-      <div class="mb-8 inline-block relative group">
+    <div class="max-w-5xl mx-auto relative z-10" data-aos="fade-up" data-aos-duration="900">
+      <div class="mb-6 inline-block relative group">
         <div class="absolute -inset-1 bg-gradient-to-r from-primary to-red-600 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
-        <img src="fotoperfil.png" alt="Francelino Neto Santos" class="relative w-36 h-36 md:w-48 md:h-48 rounded-full border-4 border-dark object-cover mx-auto">
+        <img src="fotoperfil.png" alt="Francelino Neto Santos" class="relative w-32 h-32 md:w-44 md:h-44 rounded-full border-4 border-dark object-cover mx-auto">
       </div>
 
-      <h1 class="text-5xl md:text-7xl font-black text-white mb-6 leading-tight tracking-tight">
-        Liderança Técnica e<br>
-        <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500">Gestão Inteligente</span>
+      <!-- Credential Pills -->
+      <div class="flex flex-wrap justify-center gap-2 mb-6">
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800/90 border border-slate-700 text-slate-200">CFT Ativo 02475882379</span>
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800/90 border border-slate-700 text-sky-300">Subestações 69 kV &amp; 230 kV</span>
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800/90 border border-slate-700 text-emerald-300">GWO BST • WINDA FN844498BR</span>
+        <span class="px-3 py-1 rounded-full text-xs font-semibold bg-primary/15 border border-primary/40 text-orange-300">Criador do MDA EletroCAD</span>
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl md:text-7xl font-black text-white mb-6 leading-tight tracking-tight">
+        Engenharia Elétrica, Subestações &amp;<br>
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-500">Software MDA EletroCAD</span>
       </h1>
-      
-      <p class="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed">
-        Mestre de Obras e Eletrotécnico com sólida experiência em <strong>Subestações de Alta Tensão</strong> e Infraestrutura.
-        <br class="hidden md:block">
-        Transformando canteiros de obras com tecnologia, dados e liderança humanizada.
+
+      <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-10 leading-relaxed">
+        <strong>Francelino Neto Santos</strong> — Eletrotécnico e Líder de Obras com atuação direta em
+        <strong>Subestações de Alta Tensão (69 kV e 230 kV)</strong>, infraestrutura pesada e projetos elétricos ABNT NBR 5410.
+        Unindo rigor de canteiro e tecnologia própria para atender clientes, construtoras e empresas.
       </p>
 
       <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-        <a href="#galeria" class="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-red-600 text-white font-bold px-8 py-4 rounded-full hover:shadow-[0_0_30px_rgba(249,115,22,0.4)] transition-all transform hover:-translate-y-1">
-          Ver Portfólio de Obras
+        <a href="#inovacao" class="w-full sm:w-auto bg-gradient-to-r from-orange-500 to-red-600 text-white font-bold px-8 py-4 rounded-full hover:shadow-[0_0_30px_rgba(249,115,22,0.45)] transition-all transform hover:-translate-y-1 flex items-center justify-center gap-2">
+          <span>Conhecer o MDA EletroCAD</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
         </a>
-        <a href="#inovacao" class="w-full sm:w-auto border border-slate-600 glass text-white font-semibold px-8 py-4 rounded-full hover:bg-white/5 transition-all flex items-center justify-center gap-2">
-          <span>Minhas Ferramentas</span>
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+        <a href="#servicos" class="w-full sm:w-auto border border-slate-600 glass text-white font-semibold px-8 py-4 rounded-full hover:bg-white/10 transition-all flex items-center justify-center gap-2">
+          <span>Solicitar Projeto / Consultoria</span>
+        </a>
+        <a href="#galeria" class="w-full sm:w-auto text-slate-300 hover:text-primary font-semibold px-6 py-4 transition-colors flex items-center justify-center gap-2">
+          <span>Ver Obras Reais</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
         </a>
       </div>
     </div>
@@ -110,52 +128,59 @@
 
   <!-- Sobre -->
   <section id="sobre" class="py-24 px-4 max-w-7xl mx-auto">
-    <div class="grid md:grid-cols-2 gap-16 items-center">
+    <div class="grid lg:grid-cols-2 gap-16 items-center">
       <div data-aos="fade-right">
-        <h2 class="text-3xl md:text-4xl font-bold mb-8 border-l-4 border-primary pl-6 text-white">O Profissional de Campo</h2>
-        <div class="space-y-6 text-slate-300 text-lg leading-relaxed">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 border-l-4 border-primary pl-6 text-white">Do Canteiro de Subestações ao Software BIM/CAD</h2>
+        <div class="space-y-5 text-slate-300 text-lg leading-relaxed">
           <p>
-            Minha formação é o chão de fábrica e a subestação. Como Mestre de Obras e Eletrotécnico, entendo que o sucesso de um projeto depende de três pilares: <strong class="text-white">Segurança, Qualidade Técnica e Gestão de Pessoas</strong>.
+            Formado em <strong class="text-white">Técnico em Eletrotécnica (CFT 02475882379)</strong>, graduado em <strong class="text-white">Redes de Computadores</strong> e graduando em <strong class="text-white">Energias Renováveis (UVA/UAB)</strong>, construí minha carreira dentro das obras de infraestrutura civil pesada e montagem eletromecânica do setor elétrico.
           </p>
           <p>
-            Meu diferencial não é apenas saber "tocar a obra", mas trazer <strong class="text-white">inteligência para o processo</strong>. Desenvolvo minhas próprias ferramentas digitais para resolver problemas crônicos de comunicação e controle que planilhas comuns não resolvem.
+            Participei da execução de empreendimentos estratégicos como a <strong class="text-white">Subestação 230 kV do Projeto Bom Jardim (Qair — Icó/CE)</strong> e a conclusão da <strong class="text-white">Subestação 69 kV do Projeto Malha D'Água (Enel — Banabuiú/CE)</strong>, com certificações <strong class="text-white">GWO BST</strong>, <strong class="text-white">NR-10 / NR-10 SEP</strong>, <strong class="text-white">NR-35</strong> e <strong class="text-white">NR-33</strong>.
+          </p>
+          <p>
+            Para resolver na raiz os gargalos entre engenharia, norma e execução, desenvolvi o <strong class="text-primary">MDA EletroCAD</strong>: um sistema desktop Windows projetado para gerar projetos elétricos 2D/3D, pranchas executivas A3, comandos elétricos e listas de materiais com confiabilidade real de obra.
           </p>
         </div>
-        
-        <div class="mt-10 grid grid-cols-2 gap-6">
-          <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700 text-center hover:border-primary/50 transition-colors">
-            <span class="text-4xl font-bold text-white block mb-1">10+</span>
-            <span class="text-sm text-slate-400 uppercase tracking-wider font-semibold">Anos de Experiência</span>
+
+        <div class="mt-10 grid grid-cols-3 gap-4">
+          <div class="bg-slate-800/50 p-5 rounded-2xl border border-slate-700 text-center hover:border-primary/50 transition-colors">
+            <span class="text-3xl font-bold text-white block mb-1">230 kV</span>
+            <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Subestações AT</span>
           </div>
-          <div class="bg-slate-800/50 p-6 rounded-2xl border border-slate-700 text-center hover:border-primary/50 transition-colors">
-            <span class="text-4xl font-bold text-primary block mb-1">HV</span>
-            <span class="text-sm text-slate-400 uppercase tracking-wider font-semibold">Alta Tensão</span>
+          <div class="bg-slate-800/50 p-5 rounded-2xl border border-slate-700 text-center hover:border-primary/50 transition-colors">
+            <span class="text-3xl font-bold text-primary block mb-1">CFT</span>
+            <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Ativo • GWO BST</span>
+          </div>
+          <div class="bg-slate-800/50 p-5 rounded-2xl border border-slate-700 text-center hover:border-primary/50 transition-colors">
+            <span class="text-3xl font-bold text-sky-400 block mb-1">A3</span>
+            <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">MDA EletroCAD</span>
           </div>
         </div>
       </div>
 
-      <div class="glass p-8 md:p-10 rounded-3xl border-t border-slate-700 shadow-2xl" data-aos="fade-left">
-        <h3 class="text-2xl font-bold mb-8 text-white">Competências Chave</h3>
-        <ul class="space-y-8">
+      <div class="glass bg-slate-900/60 p-8 md:p-10 rounded-3xl border border-slate-700 shadow-2xl" data-aos="fade-left">
+        <h3 class="text-2xl font-bold mb-8 text-white">Competências &amp; Certificações</h3>
+        <ul class="space-y-7">
           <li class="flex items-start gap-5">
-            <div class="w-14 h-14 rounded-2xl bg-orange-500/10 flex items-center justify-center text-orange-500 text-2xl shrink-0 border border-orange-500/20">🏗️</div>
+            <div class="w-14 h-14 rounded-2xl bg-orange-500/10 flex items-center justify-center text-orange-500 text-2xl shrink-0 border border-orange-500/20">⚡</div>
             <div>
-              <h4 class="font-bold text-white text-lg">Gestão de Obras</h4>
-              <p class="text-slate-400 mt-1">Coordenação de cronograma físico-financeiro, liderança de equipes operacionais e fiscalização rigorosa.</p>
+              <h4 class="font-bold text-white text-lg">Subestações (69 kV / 230 kV) &amp; Projetos NBR 5410</h4>
+              <p class="text-slate-400 mt-1 text-sm leading-relaxed">Infraestrutura civil pesada e eletromecânica, padrões de entrada, aterramento BEP, iluminação pública de praças, quadros e comandos elétricos.</p>
             </div>
           </li>
           <li class="flex items-start gap-5">
-            <div class="w-14 h-14 rounded-2xl bg-yellow-500/10 flex items-center justify-center text-yellow-500 text-2xl shrink-0 border border-yellow-500/20">⚡</div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 text-2xl shrink-0 border border-emerald-500/20">🛡️</div>
             <div>
-              <h4 class="font-bold text-white text-lg">Sistemas Elétricos (SEP)</h4>
-              <p class="text-slate-400 mt-1">Técnico em Eletrotécnica com foco em montagem eletromecânica de subestações e linhas de transmissão.</p>
+              <h4 class="font-bold text-white text-lg">SMS Internacional: GWO BST &amp; NRs</h4>
+              <p class="text-slate-400 mt-1 text-sm leading-relaxed">GWO Basic Safety Training (WINDA ID: FN844498BR — válido até Nov/2028), NR-10, NR-10 SEP (Alta Tensão), NR-18, NR-35, NR-33 e NR-11.</p>
             </div>
           </li>
           <li class="flex items-start gap-5">
-            <div class="w-14 h-14 rounded-2xl bg-blue-500/10 flex items-center justify-center text-blue-500 text-2xl shrink-0 border border-blue-500/20">📈</div>
+            <div class="w-14 h-14 rounded-2xl bg-sky-500/10 flex items-center justify-center text-sky-400 text-2xl shrink-0 border border-sky-500/20">📐</div>
             <div>
-              <h4 class="font-bold text-white text-lg">Otimização de Processos</h4>
-              <p class="text-slate-400 mt-1">Uso de programação (Python) para criar dashboards e relatórios precisos de produtividade.</p>
+              <h4 class="font-bold text-white text-lg">Desenvolvimento Técnico — MDA EletroCAD</h4>
+              <p class="text-slate-400 mt-1 text-sm leading-relaxed">Engenharia de software aplicada à eletricidade: CAD 2D, vista 3D pré-laje, motor normativo ABNT, detalhamento físico de QDC/Rack, CLP Ladder e plotagem A3 vetorial.</p>
             </div>
           </li>
         </ul>
@@ -166,34 +191,63 @@
   <!-- Experiência -->
   <section id="experiencia" class="py-24 px-4 bg-slate-900/50 relative">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-3xl md:text-4xl font-bold text-center mb-20 text-white" data-aos="fade-up">Trajetória Profissional</h2>
-      
+      <div class="text-center mb-16" data-aos="fade-up">
+        <h2 class="text-3xl md:text-4xl font-bold text-white">Trajetória Profissional</h2>
+        <p class="text-slate-400 mt-3">Histórico comprovado em obras de grande porte e liderança técnica</p>
+      </div>
+
       <div class="relative">
         <div class="timeline-line h-full"></div>
 
         <!-- Item 1 -->
-        <div class="relative md:flex items-center justify-between mb-16 group" data-aos="fade-up">
+        <div class="relative md:flex items-center justify-between mb-14 group" data-aos="fade-up">
           <div class="md:w-5/12 order-1 md:text-right pr-8 pl-12 md:pl-0">
-            <span class="text-primary font-bold text-xs tracking-widest uppercase bg-primary/10 px-3 py-1 rounded-full">Atual</span>
-            <h3 class="text-2xl font-bold text-white mt-3">Gestão Técnica & Inovação</h3>
-            <p class="text-slate-400 text-sm mt-1">Setor de Energia e Infraestrutura</p>
+            <span class="text-primary font-bold text-xs tracking-widest uppercase bg-primary/10 px-3 py-1 rounded-full">Atuação Atual • Projetos &amp; Software</span>
+            <h3 class="text-xl font-bold text-white mt-3">MDA Projetos Elétricos &amp; MDA EletroCAD</h3>
+            <p class="text-slate-400 text-sm mt-1">Consultoria Técnica, Projetos &amp; Software Windows</p>
           </div>
-          <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-6 h-6 bg-primary rounded-full border-4 border-slate-900 z-10 ml-[10px] md:ml-0 shadow-[0_0_15px_rgba(249,115,22,0.5)]"></div>
-          <div class="md:w-5/12 order-1 glass p-6 rounded-2xl ml-12 md:ml-0 mt-4 md:mt-0 border border-slate-700/50 hover:border-primary/50 transition-all shadow-lg">
-            <p class="text-slate-300 leading-relaxed">Atuo implementando soluções que unem o campo ao escritório. Desenvolvo sistemas de controle de ponto e medição de obra para garantir transparência e dados reais para a engenharia.</p>
+          <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-6 h-6 bg-primary rounded-full border-4 border-slate-900 z-10 ml-[10px] md:ml-0 shadow-[0_0_15px_rgba(249,115,22,0.6)]"></div>
+          <div class="md:w-5/12 order-1 glass bg-slate-900/70 p-6 rounded-2xl ml-12 md:ml-0 mt-4 md:mt-0 border border-slate-700/60 hover:border-primary/50 transition-all shadow-lg">
+            <p class="text-slate-300 text-sm leading-relaxed">Desenvolvimento e distribuição do <strong class="text-white">MDA EletroCAD</strong> (em preparo para Microsoft Store) aliado à elaboração de projetos elétricos NBR 5410, subestações aéreas, iluminação pública em praças e automação/comandos para clientes e empresas.</p>
           </div>
         </div>
 
         <!-- Item 2 -->
-        <div class="relative md:flex items-center justify-between mb-16" data-aos="fade-up" data-aos-delay="100">
+        <div class="relative md:flex items-center justify-between mb-14" data-aos="fade-up" data-aos-delay="50">
           <div class="md:w-5/12 order-1 md:order-2 pl-12 md:pl-8">
-            <span class="text-slate-500 font-bold text-xs tracking-widest uppercase bg-slate-800 px-3 py-1 rounded-full">Sênior</span>
-            <h3 class="text-2xl font-bold text-white mt-3">Mestre de Obras</h3>
-            <p class="text-slate-400 text-sm mt-1">Subestações HV e Civil</p>
+            <span class="text-sky-400 font-bold text-xs tracking-widest uppercase bg-sky-500/10 px-3 py-1 rounded-full">10/2024 – 10/2026</span>
+            <h3 class="text-xl font-bold text-white mt-3">Encarregado Civil Nível II</h3>
+            <p class="text-slate-400 text-sm mt-1">TEES Engenharia e Sistemas Ltda</p>
+          </div>
+          <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-6 h-6 bg-sky-500 rounded-full border-4 border-slate-900 z-10 ml-[10px] md:ml-0"></div>
+          <div class="md:w-5/12 order-1 md:order-1 glass bg-slate-900/70 p-6 rounded-2xl ml-12 md:ml-0 mt-4 md:mt-0 border border-slate-700/60 hover:border-sky-400/50 transition-all shadow-lg">
+            <p class="text-slate-300 text-sm leading-relaxed">Liderança direta em infraestrutura civil pesada para Subestações de Alta Tensão: implantação da <strong class="text-white">SE 230 kV Projeto Bom Jardim (Qair — Icó/CE)</strong> e conclusão da <strong class="text-white">SE 69 kV Projeto Malha D'Água (Enel — Banabuiú/CE)</strong>, com controle de cronograma físico-financeiro, frotas e SMS.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="relative md:flex items-center justify-between mb-14" data-aos="fade-up" data-aos-delay="100">
+          <div class="md:w-5/12 order-1 md:text-right pr-8 pl-12 md:pl-0">
+            <span class="text-slate-400 font-bold text-xs tracking-widest uppercase bg-slate-800 px-3 py-1 rounded-full">05/2022 – 02/2024</span>
+            <h3 class="text-xl font-bold text-white mt-3">Mestre de Obras</h3>
+            <p class="text-slate-400 text-sm mt-1">Athos Construções</p>
           </div>
           <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-6 h-6 bg-slate-600 rounded-full border-4 border-slate-900 z-10 ml-[10px] md:ml-0"></div>
-          <div class="md:w-5/12 order-1 md:order-1 glass p-6 rounded-2xl ml-12 md:ml-0 mt-4 md:mt-0 text-right md:text-left border border-slate-700/50 hover:border-white/30 transition-all shadow-lg">
-            <p class="text-slate-300 leading-relaxed">Responsável direto pela execução de obras civis e eletromecânicas. Gestão de cronograma, leitura de projetos complexos e liderança de equipes multidisciplinares em campo.</p>
+          <div class="md:w-5/12 order-1 glass bg-slate-900/70 p-6 rounded-2xl ml-12 md:ml-0 mt-4 md:mt-0 border border-slate-700/60 hover:border-white/30 transition-all shadow-lg">
+            <p class="text-slate-300 text-sm leading-relaxed">Supervisão geral de canteiros de obras civis, coordenação de equipes multifuncionais (armadores, carpinteiros, pedreiros), controle de suprimentos e garantia de prazo e segurança do trabalho.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="relative md:flex items-center justify-between" data-aos="fade-up" data-aos-delay="150">
+          <div class="md:w-5/12 order-1 md:order-2 pl-12 md:pl-8">
+            <span class="text-slate-400 font-bold text-xs tracking-widest uppercase bg-slate-800 px-3 py-1 rounded-full">2019 – 04/2022</span>
+            <h3 class="text-xl font-bold text-white mt-3">Eletricista Industrial/Comercial &amp; Projetos</h3>
+            <p class="text-slate-400 text-sm mt-1">MPI Construções Ltda &amp; ENGPRO UNINTA</p>
+          </div>
+          <div class="absolute left-0 md:left-1/2 transform md:-translate-x-1/2 w-6 h-6 bg-slate-600 rounded-full border-4 border-slate-900 z-10 ml-[10px] md:ml-0"></div>
+          <div class="md:w-5/12 order-1 md:order-1 glass bg-slate-900/70 p-6 rounded-2xl ml-12 md:ml-0 mt-4 md:mt-0 border border-slate-700/60 hover:border-white/30 transition-all shadow-lg">
+            <p class="text-slate-300 text-sm leading-relaxed">Montagem de infraestrutura elétrica de canteiros, montagem de quadros elétricos e distribuição de cabeamento (MPI), após atuação como Supervisor de Projetos na ENGPRO UNINTA (2019).</p>
           </div>
         </div>
       </div>
@@ -203,175 +257,365 @@
   <!-- Galeria -->
   <section id="galeria" class="py-24 px-4 max-w-7xl mx-auto">
     <div class="text-center mb-16" data-aos="fade-down">
-      <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Galeria de Execução</h2>
-      <p class="text-slate-400 text-lg">Registros de campo: Onde a técnica encontra a prática.</p>
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Galeria de Execução em Campo</h2>
+      <p class="text-slate-400 text-lg">Registros reais de Subestações (69 kV e 230 kV) e infraestrutura pesada.</p>
     </div>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[250px]">
       <!-- Destaque -->
       <div class="group relative overflow-hidden rounded-2xl cursor-pointer md:col-span-2 md:row-span-2 shadow-2xl" onclick="openLightbox(this)">
-        <img src="obras_imagens/mda.jpeg" class="w-full h-full object-cover transform group-hover:scale-105 transition-duration-700 transition-transform" alt="SE Malha Dágua - Vista Geral">
+        <img src="obras_imagens/mda.jpeg" class="w-full h-full object-cover transform group-hover:scale-105 transition-duration-700 transition-transform" alt="SE Malha D'Água 69 kV (Enel) - Banabuiú/CE">
         <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent opacity-100 flex flex-col justify-end p-8">
-          <span class="text-primary font-bold text-sm mb-2 uppercase tracking-wider">Destaque</span>
-          <h3 class="text-white font-bold text-2xl md:text-3xl">SE Malha D'água (CE)</h3>
-          <p class="text-slate-300 mt-2">Infraestrutura Civil e Montagem Eletromecânica</p>
+          <span class="text-primary font-bold text-sm mb-2 uppercase tracking-wider">Destaque • Subestação 69 kV (Enel)</span>
+          <h3 class="text-white font-bold text-2xl md:text-3xl">SE Malha D'Água — Banabuiú/CE</h3>
+          <p class="text-slate-300 mt-2">Infraestrutura Civil Pesada e Montagem Eletromecânica Concluída</p>
         </div>
       </div>
 
       <div class="group relative overflow-hidden rounded-2xl cursor-pointer shadow-lg" onclick="openLightbox(this)">
-        <img src="obras_imagens/bda6.jpg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="Fundação e Concretagem">
-        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-            <span class="text-white font-bold">Ver Detalhes</span>
+        <img src="obras_imagens/bda6.jpg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="Fundação e Concretagem de Bases de Subestação">
+        <div class="absolute inset-0 bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4 text-center">
+          <span class="text-white font-bold text-sm">Fundação &amp; Concretagem • Ver Detalhes</span>
         </div>
       </div>
 
       <div class="group relative overflow-hidden rounded-2xl cursor-pointer shadow-lg" onclick="openLightbox(this)">
-        <img src="obras_imagens/mda2.jpeg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="Montagem Eletromecânica">
-        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-            <span class="text-white font-bold">Ver Detalhes</span>
+        <img src="obras_imagens/mda2.jpeg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="Montagem Eletromecânica em Subestação">
+        <div class="absolute inset-0 bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4 text-center">
+          <span class="text-white font-bold text-sm">Montagem Eletromecânica • Ver Detalhes</span>
         </div>
       </div>
 
       <div class="group relative overflow-hidden rounded-2xl cursor-pointer shadow-lg" onclick="openLightbox(this)">
-        <img src="obras_imagens/bda10.jpg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="Estruturas Metálicas">
-        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-            <span class="text-white font-bold">Ver Detalhes</span>
+        <img src="obras_imagens/bda10.jpg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="Estruturas Metálicas em Pátio de Alta Tensão">
+        <div class="absolute inset-0 bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4 text-center">
+          <span class="text-white font-bold text-sm">Estruturas &amp; Pátio AT • Ver Detalhes</span>
         </div>
       </div>
 
       <div class="group relative overflow-hidden rounded-2xl cursor-pointer shadow-lg" onclick="openLightbox(this)">
-        <img src="obras_imagens/bomjardin.jpeg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="Terraplanagem">
-        <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-            <span class="text-white font-bold">Ver Detalhes</span>
+        <img src="obras_imagens/bomjardin.jpeg" class="w-full h-full object-cover transform group-hover:scale-110 transition-duration-500 transition-transform" alt="SE 230 kV Projeto Bom Jardim (Qair) - Icó/CE">
+        <div class="absolute inset-0 bg-black/55 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-4 text-center">
+          <span class="text-white font-bold text-sm">SE 230 kV Bom Jardim (Qair) • Ver Detalhes</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Inovação -->
-  <section id="inovacao" class="py-24 px-4 bg-slate-800/30 border-y border-slate-800">
+  <!-- Inovação / Vitrine Oficial MDA EletroCAD -->
+  <section id="inovacao" class="py-24 px-4 bg-slate-800/35 border-y border-slate-800">
     <div class="max-w-7xl mx-auto">
-      <div class="text-center mb-16">
-        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Tecnologia Aplicada à Engenharia</h2>
-        <p class="text-slate-400 max-w-2xl mx-auto text-lg">
-          Minha experiência em programação serve a um único propósito: <strong>Melhorar a gestão da obra</strong>. 
-          Desenvolvi estas ferramentas para uso próprio e da equipe, visando eliminar papel e erros humanos.
+      <div class="text-center mb-12" data-aos="fade-up">
+        <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider bg-primary/15 text-orange-300 border border-primary/40 mb-4">
+          Software Proprietário de Engenharia • Windows 10/11
+        </span>
+        <h2 class="text-3xl md:text-5xl font-black mb-4 text-white">
+          MDA <span class="text-primary">EletroCAD</span>
+        </h2>
+        <p class="text-slate-300 max-w-3xl mx-auto text-lg leading-relaxed">
+          Sistema BIM/CAD completo para projetos elétricos de baixa tensão, postes e iluminação de praças, quadros realistas, comandos elétricos &amp; CLP e plotagem executiva em A3 — construído com mentalidade de obra para eliminar retrabalhos e garantir 100% de aderência às normas ABNT.
         </p>
       </div>
 
-      <div class="swiper mySwiper pb-12">
+      <!-- Carrossel Visual do Software (clique abre Lightbox) -->
+      <div class="swiper mySwiper pb-12 mb-12">
         <div class="swiper-wrapper">
           <div class="swiper-slide relative group">
-            <div class="glass p-2 rounded-2xl border border-slate-700 hover:border-primary/50 transition-colors">
-                <img src="obras_imagens/sistema1.png" alt="Sistema 1" class="rounded-xl w-full object-cover h-64">
-                <div class="p-4">
-                    <h4 class="text-white font-bold text-lg">Dashboard de Produtividade</h4>
-                    <p class="text-slate-400 text-sm mt-1">Análise em tempo real do avanço físico.</p>
-                </div>
+            <div class="glass bg-slate-900/80 p-2 rounded-2xl border border-slate-700 hover:border-primary/60 transition-colors cursor-pointer" onclick="openLightbox(this)">
+              <img src="midia_eletrocad/slide-1-planta-2d.jpg" alt="MDA EletroCAD — Planta Baixa 2D Inteligente e NBR 5410" class="rounded-xl w-full object-cover h-64">
+              <div class="p-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-sky-400">CAD 2D • NBR 5410 / NBR 5444</span>
+                <h4 class="text-white font-bold text-lg mt-1">Planta Baixa &amp; Roteamento</h4>
+                <p class="text-slate-400 text-sm mt-1">Lançamento de pontos, eletrodutos curvos, circuitos e queda de tensão em tempo real.</p>
+              </div>
             </div>
           </div>
+
           <div class="swiper-slide relative group">
-            <div class="glass p-2 rounded-2xl border border-slate-700 hover:border-primary/50 transition-colors">
-                <img src="obras_imagens/sistema2.png" alt="Sistema 2" class="rounded-xl w-full object-cover h-64">
-                <div class="p-4">
-                    <h4 class="text-white font-bold text-lg">Controle de Obras</h4>
-                    <p class="text-slate-400 text-sm mt-1">Gestão de efetivo e materiais.</p>
-                </div>
+            <div class="glass bg-slate-900/80 p-2 rounded-2xl border border-slate-700 hover:border-primary/60 transition-colors cursor-pointer" onclick="openLightbox(this)">
+              <img src="midia_eletrocad/slide-2-vista-3d-postes.jpg" alt="MDA EletroCAD — Vista 3D Realista, Postes de Concreto e Rede Subterrânea" class="rounded-xl w-full object-cover h-64">
+              <div class="p-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">BIM 3D • NBR 8451 / Enel</span>
+                <h4 class="text-white font-bold text-lg mt-1">Vista 3D Pré-Laje &amp; Postes</h4>
+                <p class="text-slate-400 text-sm mt-1">Visualização espacial, postes Duplo T/Circulares, iluminação de praças e valas Método D.</p>
+              </div>
             </div>
           </div>
+
           <div class="swiper-slide relative group">
-            <div class="glass p-2 rounded-2xl border border-slate-700 hover:border-primary/50 transition-colors">
-                <img src="obras_imagens/sistema3.png" alt="Sistema 3" class="rounded-xl w-full object-cover h-64">
-                <div class="p-4">
-                    <h4 class="text-white font-bold text-lg">Relatórios Automatizados</h4>
-                    <p class="text-slate-400 text-sm mt-1">Geração de RDOs e medições.</p>
-                </div>
+            <div class="glass bg-slate-900/80 p-2 rounded-2xl border border-slate-700 hover:border-primary/60 transition-colors cursor-pointer" onclick="openLightbox(this)">
+              <img src="midia_eletrocad/slide-3-quadros-pranchas.jpg" alt="MDA EletroCAD — Quadro Realista QDC, Rack e Caderno A3 Executivo" class="rounded-xl w-full object-cover h-64">
+              <div class="p-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-400">QDC DIN • Caderno A3 Executivo</span>
+                <h4 class="text-white font-bold text-lg mt-1">Quadro Realista &amp; Detalhes</h4>
+                <p class="text-slate-400 text-sm mt-1">Espelho DIN realista (IDR, DPS, BEP), Rack 19&quot;, Unifilar, Memorial Técnico e BOM.</p>
+              </div>
             </div>
           </div>
+
           <div class="swiper-slide relative group">
-            <div class="glass p-2 rounded-2xl border border-slate-700 hover:border-primary/50 transition-colors">
-                <img src="obras_imagens/sistema5.png" alt="Sistema 5" class="rounded-xl w-full object-cover h-64">
-                <div class="p-4">
-                    <h4 class="text-white font-bold text-lg">Gestão de Frota</h4>
-                    <p class="text-slate-400 text-sm mt-1">Controle de abastecimento e manutenção.</p>
-                </div>
+            <div class="glass bg-slate-900/80 p-2 rounded-2xl border border-slate-700 hover:border-primary/60 transition-colors cursor-pointer" onclick="openLightbox(this)">
+              <img src="midia_eletrocad/slide-4-comandos-clp.svg" alt="MDA EletroCAD — Comandos Elétricos, Simulador CLP Ladder NR-12 e Detalhes BIM 2D" class="rounded-xl w-full object-cover h-64 bg-slate-950">
+              <div class="p-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-orange-400">IEC 60947 • NR-12 • BIM 2D</span>
+                <h4 class="text-white font-bold text-lg mt-1">Comandos, CLP &amp; Detalhes Típicos</h4>
+                <p class="text-slate-400 text-sm mt-1">Partidas diretas, Y-Δ, simulador CLP Ladder ao vivo e biblioteca vetorial SVG/DXF.</p>
+              </div>
             </div>
           </div>
         </div>
         <div class="swiper-pagination !bottom-0"></div>
       </div>
+
+      <!-- Pilares Técnicos + Amostras Reais + CTA Microsoft Store -->
+      <div class="grid lg:grid-cols-12 gap-8 items-stretch">
+        <div class="lg:col-span-7 glass bg-slate-900/75 rounded-3xl p-8 border border-slate-700 flex flex-col justify-between">
+          <div>
+            <h3 class="text-2xl font-bold text-white mb-6">O que o MDA EletroCAD entrega em minutos</h3>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-950/60 border border-slate-800">
+                <h4 class="font-bold text-white text-sm mb-1">✔ Motor Normativo ABNT</h4>
+                <p class="text-slate-400 text-xs leading-relaxed">Checagem NBR 5410, NBR 5444, NBR 14136, NBR 14565, NBR 16690 e catálogos de postes NBR 8451 / Enel.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-950/60 border border-slate-800">
+                <h4 class="font-bold text-white text-sm mb-1">✔ Pranchas A3 Vetoriais Prontas</h4>
+                <p class="text-slate-400 text-xs leading-relaxed">Planta, QDC realista, Unifilar, Corte Vertical 2D e Biblioteca de Detalhes Típicos com suporte a .SVG/.DXF.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-950/60 border border-slate-800">
+                <h4 class="font-bold text-white text-sm mb-1">✔ Orçamento &amp; Lista de Materiais</h4>
+                <p class="text-slate-400 text-xs leading-relaxed">Quantitativo automático por pavimento e circuito integrado ao Memorial Técnico e à EAP da obra.</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-950/60 border border-slate-800">
+                <h4 class="font-bold text-white text-sm mb-1">✔ Comandos Elétricos &amp; CLP</h4>
+                <p class="text-slate-400 text-xs leading-relaxed">Diagrama multifilar de força, painel DIN NR-12 e editor/simulador Ladder sincronizados com o orçamento.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Amostras Reais Geradas pelo Software -->
+          <div class="mt-7 pt-6 border-t border-slate-800">
+            <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Amostras Reais Geradas no MDA EletroCAD (Baixe e Confira a Qualidade):</p>
+            <div class="flex flex-wrap gap-3">
+              <a href="midia_eletrocad/Sobrado_Pranchas_Executivas_A3_Final.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-primary text-white text-xs font-semibold border border-slate-700 transition-colors">
+                <span>📄 Ver Caderno Pranchas A3 (PDF)</span>
+              </a>
+              <a href="midia_eletrocad/Sobrado_Memorial_Tecnico_Final.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-primary text-white text-xs font-semibold border border-slate-700 transition-colors">
+                <span>📋 Ver Memorial Técnico (PDF)</span>
+              </a>
+              <a href="midia_eletrocad/tutorial_casa_6x25_site.html" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-sky-600 text-white text-xs font-semibold border border-slate-700 transition-colors">
+                <span>🎓 Abrir Guia Passo a Passo</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card Microsoft Store & Acesso -->
+        <div class="lg:col-span-5 rounded-3xl bg-gradient-to-br from-slate-900 via-slate-900 to-orange-950/30 p-8 border border-primary/40 shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs font-bold text-slate-200 mb-5">
+              <span class="text-sky-400">⊞</span> Microsoft Store • Windows Desktop
+            </div>
+            <h3 class="text-2xl font-extrabold text-white mb-3">Leve o MDA EletroCAD para seus Projetos</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Ideal para engenheiros, eletrotécnicos, escritórios e empresas que precisam acelerar orçamentos, padronizar pranchas A3 e validar instalações conforme as normas brasileiras — 100% offline e sem mensalidade de nuvem obrigatória.
+            </p>
+            <ul class="space-y-2 text-xs text-slate-300 mb-8">
+              <li>• Processamento local seguro no Windows 10 / 11 (64 bits)</li>
+              <li>• Atalhos estilo AutoCAD + Assistente inteligente NBR 5410</li>
+              <li>• Suporte direto com o desenvolvedor e atualizações contínuas</li>
+            </ul>
+          </div>
+
+          <div class="space-y-3">
+            <a id="store-download-btn" href="#contato" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-orange-500 to-red-600 hover:from-orange-400 hover:to-red-500 text-white font-bold text-center shadow-lg shadow-orange-500/25 transition-all flex items-center justify-center gap-3">
+              <span>⊞</span>
+              <span id="store-download-label">Solicitar Acesso / Microsoft Store</span>
+            </a>
+            <p id="store-badge-note" class="text-[11px] text-center text-slate-400">
+              Em preparação final de pacote para a Microsoft Store — solicite acesso antecipado ou demonstração para sua empresa.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços & Soluções (Captação Pessoas Físicas e Empresas) -->
+  <section id="servicos" class="py-24 px-4 max-w-7xl mx-auto">
+    <div class="text-center mb-16" data-aos="fade-up">
+      <span class="text-primary font-bold text-xs uppercase tracking-widest">Atendimento Direto • Brasil</span>
+      <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-4 text-white">Soluções para Clientes e Empresas</h2>
+      <p class="text-slate-400 max-w-2xl mx-auto text-lg">Escolha o serviço ideal para sua obra, empresa ou equipe técnica e fale diretamente pelo WhatsApp.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- B2C -->
+      <div class="glass bg-slate-900/70 p-8 rounded-3xl border border-slate-700 hover:border-primary/60 transition-all flex flex-col justify-between">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-orange-500/15 border border-orange-500/30 flex items-center justify-center text-2xl mb-6">🏠</div>
+          <span class="text-xs font-bold uppercase tracking-wider text-orange-400">Para Obras &amp; Empreendimentos</span>
+          <h3 class="text-2xl font-bold text-white mt-2 mb-3">Projetos Elétricos Completos</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6">
+            Projetos residenciais, comerciais, prediais, iluminação de praças em postes e padrões de entrada conforme ABNT NBR 5410 e normas da concessionária.
+          </p>
+          <ul class="space-y-2 text-xs text-slate-300 mb-8">
+            <li>• Caderno executivo A3 + Memorial Técnico</li>
+            <li>• Lista completa de materiais (BOM)</li>
+            <li>• Modelagem 3D pré-laje para evitar erros na obra</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/5588988136586?text=Ol%C3%A1%20Neto%2C%20vim%20pelo%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20um%20or%C3%A7amento%20de%20Projeto%20El%C3%A9trico." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-primary text-white font-semibold text-sm text-center border border-slate-700 transition-colors">
+          Solicitar Orçamento de Projeto
+        </a>
+      </div>
+
+      <!-- B2B -->
+      <div class="glass bg-slate-900/70 p-8 rounded-3xl border border-slate-700 hover:border-sky-400/60 transition-all flex flex-col justify-between">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-2xl mb-6">🏭</div>
+          <span class="text-xs font-bold uppercase tracking-wider text-sky-400">Para Construtoras &amp; Empresas</span>
+          <h3 class="text-2xl font-bold text-white mt-2 mb-3">Subestações, Campo &amp; Consultoria</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6">
+            Supervisão técnica, execução de infraestrutura pesada, subestações aéreas/AT (69 kV e 230 kV), parques renováveis e gestão de produtividade.
+          </p>
+          <ul class="space-y-2 text-xs text-slate-300 mb-8">
+            <li>• Vivência comprovada em SE 230 kV (Qair) e 69 kV (Enel)</li>
+            <li>• CFT Ativo + GWO BST + NR-10 SEP + NR-35/33</li>
+            <li>• Atuação presencial ou suporte técnico especializado</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/5588988136586?text=Ol%C3%A1%20Neto%2C%20represento%20uma%20empresa%20e%20gostaria%20de%20conversar%20sobre%20Subesta%C3%A7%C3%B5es%20%2F%20Consultoria%20T%C3%A9cnica." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-sky-600 text-white font-semibold text-sm text-center border border-slate-700 transition-colors">
+          Falar sobre Demanda Empresarial
+        </a>
+      </div>
+
+      <!-- Software / Automação -->
+      <div class="glass bg-slate-900/70 p-8 rounded-3xl border border-slate-700 hover:border-emerald-400/60 transition-all flex flex-col justify-between">
+        <div>
+          <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-2xl mb-6">⚙️</div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Software &amp; Automação</span>
+          <h3 class="text-2xl font-bold text-white mt-2 mb-3">MDA EletroCAD &amp; Comandos/CLP</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-6">
+            Implantação do MDA EletroCAD para escritórios e projetistas, além de diagramas multifilares, painéis DIN NR-12 e lógicas de comando/CLP.
+          </p>
+          <ul class="space-y-2 text-xs text-slate-300 mb-8">
+            <li>• Demonstração comercial e suporte de implantação</li>
+            <li>• Partidas de motores, bombas duplas e iluminação pública</li>
+            <li>• Parcerias técnicas e customizações sob medida</li>
+          </ul>
+        </div>
+        <a href="https://wa.me/5588988136586?text=Ol%C3%A1%20Neto%2C%20tenho%20interesse%20no%20software%20MDA%20EletroCAD%20%2F%20Comandos%20e%20CLP." target="_blank" rel="noopener noreferrer" class="w-full py-3 px-5 rounded-xl bg-slate-800 hover:bg-emerald-600 text-white font-semibold text-sm text-center border border-slate-700 transition-colors">
+          Interesse no MDA EletroCAD
+        </a>
+      </div>
     </div>
   </section>
 
   <!-- Calculadoras -->
-  <section id="calculadoras" class="py-24 px-4">
+  <section id="calculadoras" class="py-24 px-4 bg-slate-900/30 border-t border-slate-800/80">
     <div class="max-w-6xl mx-auto">
       <div class="text-center mb-16">
-        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Ferramentas de Cálculo Rápido</h2>
-        <p class="text-slate-400">Utilitários desenvolvidos para agilizar o dia a dia no canteiro.</p>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Ferramentas Web de Cálculo Rápido</h2>
+        <p class="text-slate-400">Utilitários gratuitos desenvolvidos para agilizar conferências em campo.</p>
       </div>
-      
+
       <div class="grid md:grid-cols-3 gap-8">
-        <a href="calculadoras/callcivil.html" target="_blank" class="group glass p-8 rounded-3xl hover:bg-slate-800 transition-all border border-slate-700 hover:border-primary hover:-translate-y-2">
-            <div class="w-16 h-16 bg-slate-700 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">🏗️</div>
-            <h3 class="text-2xl font-bold text-white mb-2">Civil</h3>
-            <p class="text-slate-400 text-sm">Cálculo de materiais, concreto e armação.</p>
+        <a href="calculadoras/callcivil.html" target="_blank" class="group glass bg-slate-900/60 p-8 rounded-3xl hover:bg-slate-800 transition-all border border-slate-700 hover:border-primary hover:-translate-y-2">
+          <div class="w-16 h-16 bg-slate-700 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">🏗️</div>
+          <h3 class="text-2xl font-bold text-white mb-2">Civil</h3>
+          <p class="text-slate-400 text-sm">Cálculo de materiais, concreto e armação.</p>
         </a>
-        <a href="calculadoras/calleletrica.html" target="_blank" class="group glass p-8 rounded-3xl hover:bg-slate-800 transition-all border border-slate-700 hover:border-primary hover:-translate-y-2">
-            <div class="w-16 h-16 bg-slate-700 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">⚡</div>
-            <h3 class="text-2xl font-bold text-white mb-2">Elétrica</h3>
-            <p class="text-slate-400 text-sm">Dimensionamento de cabos, carga e proteção.</p>
+        <a href="calculadoras/calleletrica.html" target="_blank" class="group glass bg-slate-900/60 p-8 rounded-3xl hover:bg-slate-800 transition-all border border-slate-700 hover:border-primary hover:-translate-y-2">
+          <div class="w-16 h-16 bg-slate-700 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">⚡</div>
+          <h3 class="text-2xl font-bold text-white mb-2">Elétrica</h3>
+          <p class="text-slate-400 text-sm">Dimensionamento de cabos, carga e proteção.</p>
         </a>
-        <a href="calculadoras/callterraplan.html" target="_blank" class="group glass p-8 rounded-3xl hover:bg-slate-800 transition-all border border-slate-700 hover:border-primary hover:-translate-y-2">
-            <div class="w-16 h-16 bg-slate-700 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">🚜</div>
-            <h3 class="text-2xl font-bold text-white mb-2">Terraplanagem</h3>
-            <p class="text-slate-400 text-sm">Cálculo de volumes de corte e aterro.</p>
+        <a href="calculadoras/callterraplan.html" target="_blank" class="group glass bg-slate-900/60 p-8 rounded-3xl hover:bg-slate-800 transition-all border border-slate-700 hover:border-primary hover:-translate-y-2">
+          <div class="w-16 h-16 bg-slate-700 rounded-2xl flex items-center justify-center text-3xl mb-6 group-hover:bg-primary group-hover:text-white transition-colors">🚜</div>
+          <h3 class="text-2xl font-bold text-white mb-2">Terraplanagem</h3>
+          <p class="text-slate-400 text-sm">Cálculo de volumes de corte e aterro.</p>
         </a>
       </div>
     </div>
   </section>
 
   <!-- Contato -->
-  <section id="contato" class="py-24 px-4 bg-gradient-to-b from-transparent to-slate-900/80">
-    <div class="max-w-4xl mx-auto glass rounded-3xl p-8 md:p-12 border border-slate-700 shadow-2xl" data-aos="fade-up">
+  <section id="contato" class="py-24 px-4 bg-gradient-to-b from-transparent to-slate-900/90">
+    <div class="max-w-5xl mx-auto glass bg-slate-900/75 rounded-3xl p-8 md:p-12 border border-slate-700 shadow-2xl" data-aos="fade-up">
       <div class="text-center mb-10">
-        <h2 class="text-3xl font-bold mb-4 text-white">Vamos Trabalhar Juntos?</h2>
-        <p class="text-slate-400">
-          Disponível para gestão de obras, consultoria técnica e implementação de eficiência no canteiro.
+        <h2 class="text-3xl font-bold mb-3 text-white">Vamos Trabalhar Juntos?</h2>
+        <p class="text-slate-400 max-w-2xl mx-auto">
+          Atendimento direto para projetos elétricos, consultoria em subestações e obras, oportunidades técnicas ou parcerias com o <strong class="text-white">MDA EletroCAD</strong>.
         </p>
       </div>
 
-      <div class="grid md:grid-cols-2 gap-12">
+      <div class="grid md:grid-cols-2 gap-12 items-start">
         <div class="space-y-6">
-            <div>
-                <h4 class="text-white font-bold mb-2">Contato Direto</h4>
-                <p class="text-slate-400 flex items-center gap-2">
-                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                    francelinotees@gmail.com
-                </p>
-            </div>
-            <div>
-                <h4 class="text-white font-bold mb-2">Localização</h4>
-                <p class="text-slate-400 flex items-center gap-2">
-                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                    Disponível para viagens
-                </p>
-            </div>
+          <div>
+            <h4 class="text-white font-bold mb-2">WhatsApp Comercial</h4>
+            <a href="https://wa.me/5588988136586" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-semibold flex items-center gap-2 transition-colors">
+              <span>📱</span>
+              <span>(88) 98813-6586 — Atender pelo WhatsApp</span>
+            </a>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-2">E-mail Oficial</h4>
+            <a href="mailto:francelinotees@gmail.com" class="text-slate-300 hover:text-primary flex items-center gap-2 transition-colors">
+              <svg class="w-5 h-5 text-primary shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+              <span>francelinotees@gmail.com</span>
+            </a>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-2">LinkedIn</h4>
+            <a href="https://www.linkedin.com/in/francelino-neto-17671b158" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 text-sm flex items-center gap-2 transition-colors">
+              <span>🔗</span>
+              <span>linkedin.com/in/francelino-neto-17671b158</span>
+            </a>
+          </div>
+
+          <div>
+            <h4 class="text-white font-bold mb-2">Localização &amp; Registro</h4>
+            <p class="text-slate-400 text-sm flex items-start gap-2">
+              <svg class="w-5 h-5 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+              <span>Massapê/CE • Disponível para projetos remotos em todo o Brasil e viagens para obras/subestações (CFT 02475882379 • CNH AB).</span>
+            </p>
+          </div>
         </div>
 
-        <form action="mailto:francelinotees@gmail.com" method="post" enctype="text/plain" class="space-y-4">
-            <div>
-                <input type="text" placeholder="Seu Nome" class="w-full bg-slate-800/50 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors">
-            </div>
-            <div>
-                <input type="email" placeholder="Seu Email" class="w-full bg-slate-800/50 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors">
-            </div>
-            <div>
-                <textarea rows="4" placeholder="Sua Mensagem" class="w-full bg-slate-800/50 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors"></textarea>
-            </div>
-            <button type="submit" class="w-full bg-primary text-white font-bold px-6 py-3 rounded-lg hover:bg-orange-600 transition-all shadow-lg shadow-orange-500/20">
-                Enviar Mensagem
+        <form id="contact-form" class="space-y-4">
+          <div>
+            <label for="lead-nome" class="sr-only">Seu Nome</label>
+            <input id="lead-nome" name="nome" type="text" required placeholder="Seu Nome ou Empresa" class="w-full bg-slate-800/70 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors">
+          </div>
+          <div>
+            <label for="lead-email" class="sr-only">Seu E-mail ou Telefone</label>
+            <input id="lead-email" name="contato" type="text" required placeholder="Seu E-mail ou WhatsApp" class="w-full bg-slate-800/70 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors">
+          </div>
+          <div>
+            <label for="lead-tipo" class="sr-only">Assunto</label>
+            <select id="lead-tipo" name="tipo_servico" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors">
+              <option value="Projeto Elétrico (Residencial / Comercial / Praça)">Projeto Elétrico (Residencial / Comercial / Praça)</option>
+              <option value="Empresa / Subestação / Consultoria em Obra">Empresa / Subestação / Consultoria em Obra</option>
+              <option value="MDA EletroCAD / Microsoft Store / Comandos & CLP">MDA EletroCAD / Microsoft Store / Comandos &amp; CLP</option>
+              <option value="Oportunidade Profissional / Contratação">Oportunidade Profissional / Contratação</option>
+            </select>
+          </div>
+          <div>
+            <label for="lead-msg" class="sr-only">Sua Mensagem</label>
+            <textarea id="lead-msg" name="mensagem" rows="4" required placeholder="Descreva brevemente sua obra, projeto ou necessidade..." class="w-full bg-slate-800/70 border border-slate-600 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-primary transition-colors"></textarea>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3 pt-1">
+            <button id="btn-whatsapp-submit" type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-5 py-3.5 rounded-lg transition-all shadow-lg shadow-emerald-600/20 text-sm">
+              Enviar via WhatsApp
             </button>
+            <button id="btn-email-submit" type="button" class="w-full bg-primary hover:bg-orange-600 text-white font-bold px-5 py-3.5 rounded-lg transition-all shadow-lg shadow-orange-500/20 text-sm">
+              Enviar por E-mail
+            </button>
+          </div>
+          <p id="form-feedback" class="text-xs text-slate-400 text-center hidden"></p>
         </form>
       </div>
     </div>
@@ -379,27 +623,189 @@
 
   <!-- Footer -->
   <footer class="bg-slate-950 py-12 border-t border-slate-800">
-      <div class="max-w-7xl mx-auto px-4 text-center">
-          <div class="flex items-center justify-center gap-2 mb-6">
-            <span class="font-bold text-2xl tracking-tight text-white">Neto<span class="text-primary">Santos</span></span>
-          </div>
-          <p class="text-slate-500 text-sm mb-6">
-              Engenharia, Gestão e Tecnologia. Construindo o futuro com eficiência.
-          </p>
-          <div class="text-slate-600 text-sm">
-            <p>© <span id="year"></span> Francelino Neto Santos. Todos os direitos reservados.</p>
-          </div>
+    <div class="max-w-7xl mx-auto px-4 text-center space-y-4">
+      <div class="flex items-center justify-center gap-2">
+        <span class="font-bold text-2xl tracking-tight text-white">Neto<span class="text-primary">Santos</span> <span class="text-slate-600 font-light">|</span> <span class="text-slate-200 font-bold text-lg">MDA EletroCAD</span></span>
       </div>
+      <p class="text-slate-500 text-sm">
+        Engenharia Elétrica, Subestações e Tecnologia Aplicada. CFT Ativo 02475882379 • WINDA ID FN844498BR.
+      </p>
+      <div class="flex flex-wrap justify-center gap-6 text-xs text-slate-400 pt-1">
+        <a href="privacidade.html" class="hover:text-primary underline underline-offset-4 transition-colors">Política de Privacidade — MDA EletroCAD (Microsoft Store)</a>
+        <a href="mailto:francelinotees@gmail.com" class="hover:text-primary transition-colors">francelinotees@gmail.com</a>
+        <a href="https://www.linkedin.com/in/francelino-neto-17671b158" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">LinkedIn</a>
+      </div>
+      <div class="text-slate-600 text-xs pt-2">
+        <p>© <span id="year">2026</span> Francelino Neto Santos • MDA Projetos Elétricos. Todos os direitos reservados.</p>
+      </div>
+    </div>
   </footer>
 
   <!-- Lightbox -->
   <div id="lightbox" class="fixed inset-0 z-[999] bg-black/95 hidden items-center justify-center p-4 opacity-0 transition-opacity duration-300">
-    <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white text-4xl hover:text-primary transition-colors">&times;</button>
-    <img id="lightboxImage" src="" class="max-h-[90vh] max-w-full rounded-lg shadow-2xl">
+    <button onclick="closeLightbox()" aria-label="Fechar imagem" class="absolute top-6 right-6 text-white text-4xl hover:text-primary transition-colors">&times;</button>
+    <img id="lightboxImage" src="" alt="Visualização ampliada" class="max-h-[90vh] max-w-full rounded-lg shadow-2xl">
   </div>
 
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="js/script.js"></script>
+
+  <script>
+    (() => {
+      // =========================================================================
+      // CONFIGURAÇÕES RÁPIDAS (Cole seus links reais quando desejar)
+      // 1) Quando publicar na Microsoft Store, cole a URL oficial abaixo:
+      const URL_MICROSOFT_STORE = '#contato';
+      // 2) Opcional: cole um endpoint Formspree/Web3Forms para envio HTTPS direto:
+      const FORMSPREE_ENDPOINT = '';
+      const WHATSAPP_NUMBER = '5588988136586';
+      const EMAIL_CONTATO = 'francelinotees@gmail.com';
+      // =========================================================================
+
+      const yearEl = document.getElementById('year');
+      if (yearEl && !yearEl.textContent.trim()) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Configura botão Microsoft Store dinamicamente
+      const storeBtn = document.getElementById('store-download-btn');
+      const storeLabel = document.getElementById('store-download-label');
+      const storeNote = document.getElementById('store-badge-note');
+      if (storeBtn && URL_MICROSOFT_STORE && URL_MICROSOFT_STORE !== '#contato') {
+        storeBtn.setAttribute('href', URL_MICROSOFT_STORE);
+        storeBtn.setAttribute('target', '_blank');
+        storeBtn.setAttribute('rel', 'noopener noreferrer');
+        if (storeLabel) storeLabel.textContent = 'Baixar MDA EletroCAD na Microsoft Store';
+        if (storeNote) storeNote.textContent = 'Instalação oficial e verificada para Windows 10 e Windows 11.';
+      }
+
+      // Fallback leve caso js/script.js não esteja presente em pré-visualização local
+      if (typeof window.openLightbox !== 'function') {
+        window.openLightbox = (el) => {
+          const img = el && el.querySelector ? el.querySelector('img') : null;
+          const lb = document.getElementById('lightbox');
+          const lbImg = document.getElementById('lightboxImage');
+          if (!img || !lb || !lbImg) return;
+          lbImg.src = img.src;
+          lbImg.alt = img.alt || 'Imagem ampliada';
+          lb.classList.remove('hidden');
+          lb.classList.add('flex');
+          requestAnimationFrame(() => lb.classList.remove('opacity-0'));
+        };
+      }
+      if (typeof window.closeLightbox !== 'function') {
+        window.closeLightbox = () => {
+          const lb = document.getElementById('lightbox');
+          if (!lb) return;
+          lb.classList.add('opacity-0');
+          setTimeout(() => {
+            lb.classList.add('hidden');
+            lb.classList.remove('flex');
+          }, 250);
+        };
+      }
+
+      const menuBtn = document.getElementById('menu-btn');
+      const menuEl = document.getElementById('menu');
+      if (menuBtn && menuEl && !menuBtn.dataset.boundFallback) {
+        menuBtn.dataset.boundFallback = '1';
+        menuBtn.addEventListener('click', () => {
+          menuEl.classList.toggle('hidden');
+        });
+      }
+
+      if (typeof AOS !== 'undefined' && !document.documentElement.classList.contains('aos-initialized')) {
+        AOS.init({ once: true, duration: 700 });
+      }
+      const swiperContainer = document.querySelector('.mySwiper');
+      if (swiperContainer && !swiperContainer.swiper && typeof Swiper !== 'undefined') {
+        new Swiper('.mySwiper', {
+          slidesPerView: 1,
+          spaceBetween: 20,
+          loop: true,
+          autoplay: { delay: 4200, disableOnInteraction: false },
+          pagination: { el: '.swiper-pagination', clickable: true },
+          breakpoints: {
+            768: { slidesPerView: 2 },
+            1024: { slidesPerView: 3 }
+          }
+        });
+      }
+
+      // Envio inteligente do formulário (WhatsApp, E-mail formatado ou Formspree)
+      const form = document.getElementById('contact-form');
+      const emailBtn = document.getElementById('btn-email-submit');
+      const feedbackEl = document.getElementById('form-feedback');
+
+      function showFeedback(msg) {
+        if (!feedbackEl) return;
+        feedbackEl.textContent = msg;
+        feedbackEl.classList.remove('hidden');
+      }
+
+      function readFormData() {
+        const nome = (document.getElementById('lead-nome')?.value || '').trim();
+        const contato = (document.getElementById('lead-email')?.value || '').trim();
+        const tipo = (document.getElementById('lead-tipo')?.value || '').trim();
+        const mensagem = (document.getElementById('lead-msg')?.value || '').trim();
+        return { nome, contato, tipo, mensagem };
+      }
+
+      function buildPlainMessage(data) {
+        return [
+          `Olá Francelino Neto! Contato via Portfólio.`,
+          `Nome/Empresa: ${data.nome}`,
+          `Retorno: ${data.contato}`,
+          `Assunto: ${data.tipo}`,
+          `Mensagem: ${data.mensagem}`,
+        ].join('\n');
+      }
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const data = readFormData();
+          if (!data.nome || !data.contato || !data.mensagem) {
+            showFeedback('Preencha nome, contato e mensagem antes de enviar.');
+            return;
+          }
+          const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(buildPlainMessage(data))}`;
+          window.open(url, '_blank', 'noopener,noreferrer');
+          showFeedback('Abrindo conversa no WhatsApp com seus dados preenchidos.');
+        });
+      }
+
+      if (emailBtn) {
+        emailBtn.addEventListener('click', async () => {
+          const data = readFormData();
+          if (!data.nome || !data.contato || !data.mensagem) {
+            showFeedback('Preencha nome, contato e mensagem antes de enviar.');
+            return;
+          }
+          if (FORMSPREE_ENDPOINT) {
+            try {
+              const res = await fetch(FORMSPREE_ENDPOINT, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify(data),
+              });
+              if (res.ok) {
+                showFeedback('Mensagem enviada com sucesso!');
+                form && form.reset();
+                return;
+              }
+            } catch (_) {
+              // Fallback para mailto abaixo
+            }
+          }
+          const subject = `[Portfólio] ${data.tipo} — ${data.nome}`;
+          const mailUrl = `mailto:${EMAIL_CONTATO}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildPlainMessage(data))}`;
+          window.location.href = mailUrl;
+          showFeedback('Abrindo seu aplicativo de e-mail com os campos preenchidos.');
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
